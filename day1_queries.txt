@@ -1,0 +1,9 @@
+1. Should I use my own profile data?
+
+2. Will Gemini API key be provided?
+
+3. Bootstrap or Tailwind?
+
+4. Is profile.json mandatory?
+
+5. What output format should the match score have?
